@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gesture-gallery
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist

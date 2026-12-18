@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.21"
+  },
+  "name": "gesture-gallery",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  }
+}
